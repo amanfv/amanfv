@@ -1,1 +1,1 @@
-Interested in high-performance computing and distributed systems. 
+Interested in high-performance and distributed systems
